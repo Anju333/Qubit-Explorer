@@ -1,4 +1,6 @@
 
+[Open Qubit Explorer in Google Colab](https://colab.research.google.com/github/Anju333/Qubit-Explorer/blob/main/Qubit_Explorer.ipynb)
+
 
 # Qubit Explorer: Quantum Gate Visualizer
 
